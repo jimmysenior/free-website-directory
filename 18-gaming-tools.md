@@ -819,6 +819,7 @@
 
 ### Game Specific
 
+-   [Eat the Earth Guide](https://www.eattheearthguide.fyi/) - Free English / Chinese Fan Guide, Utensil Calculator & Local Cake-Flavor Checklist
 -   [Tactics.tools](https://tactics.tools/) - Team Fight Tactic Guides, Stats, Tools, etc.
 -   [AC Letter Scorer](https://hunter-r.com/ac-letter-scorer/) - Animal Crossing (GCN) Letter Scorer
 -   [ACNH.Directory](https://acnh.directory/) - Animal Crossing: New Horizons Resources / Guides
